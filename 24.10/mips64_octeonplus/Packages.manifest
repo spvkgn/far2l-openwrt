@@ -1,0 +1,55 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2-16
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1793306190
+URL: https://github.com/elfmz/far2l
+Architecture: mips64_octeonplus
+Installed-Size: 28712960
+Filename: far2l-full_2.9.1.20261129_mips64_octeonplus.ipk
+Size: 5953997
+SHA256sum: 34f4a7dc0f141ee5652c253107a1738f6fa6e03536a38d6eefcb99d3fa456c89
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1793306190
+URL: https://github.com/elfmz/far2l
+Architecture: mips64_octeonplus
+Installed-Size: 4925440
+Filename: far2l-tiny_2.9.1.20261129_mips64_octeonplus.ipk
+Size: 1760834
+SHA256sum: db79d78c38bd75910b42b7b067661a9f2e6f30e6ee979cf8d97a32b568408d9f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1793306190
+URL: https://github.com/elfmz/far2l
+Architecture: mips64_octeonplus
+Installed-Size: 11458560
+Filename: far2l_2.9.1.20261129_mips64_octeonplus.ipk
+Size: 3543104
+SHA256sum: 73039c7ac66592cf2ed0d41cd1265455672ec605db4c24db660a971596e51e72
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

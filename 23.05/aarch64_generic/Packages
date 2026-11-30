@@ -1,0 +1,40 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+License: GPL-2
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 5926444
+Filename: far2l-full_2.9.1.20261129_aarch64_generic.ipk
+Size: 5887845
+SHA256sum: b98b49e60341ca550645ae888a988a7415ff54ce86da34eef939c1d980c94722
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 1733957
+Filename: far2l-tiny_2.9.1.20261129_aarch64_generic.ipk
+Size: 1731504
+SHA256sum: c7dce03dd0b916a9c8e1b47a06451642b62d93e120b827099fe224bc05c841cf
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+Architecture: aarch64_generic
+Installed-Size: 3504713
+Filename: far2l_2.9.1.20261129_aarch64_generic.ipk
+Size: 3497247
+SHA256sum: e65978b7f6ea52383422e38808ff3a8694de8a4998872e66ff2038ed97933775
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

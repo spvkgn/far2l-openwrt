@@ -1,0 +1,40 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+License: GPL-2
+Section: utils
+Architecture: arm_arm926ej-s
+Installed-Size: 5682549
+Filename: far2l-full_2.9.1.20261129_arm_arm926ej-s.ipk
+Size: 5648710
+SHA256sum: 705b36fadc5992bb2086c9be41b632cd8e5fc28521f51ed9f5eddb8b14e4d85a
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+Architecture: arm_arm926ej-s
+Installed-Size: 1645005
+Filename: far2l-tiny_2.9.1.20261129_arm_arm926ej-s.ipk
+Size: 1642084
+SHA256sum: 04d77e151234bb67abb9d5b6930db1c6ea6df3e2cd36457c1be0d2f083353529
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+Architecture: arm_arm926ej-s
+Installed-Size: 3327542
+Filename: far2l_2.9.1.20261129_arm_arm926ej-s.ipk
+Size: 3322107
+SHA256sum: b1fe8c9855ed78a063382d3317da2d3e0724f72c7e5bf85dc846666d24dee85a
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

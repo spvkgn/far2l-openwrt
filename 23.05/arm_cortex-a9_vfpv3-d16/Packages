@@ -1,0 +1,40 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+License: GPL-2
+Section: utils
+Architecture: arm_cortex-a9_vfpv3-d16
+Installed-Size: 5631551
+Filename: far2l-full_2.9.1.20261129_arm_cortex-a9_vfpv3-d16.ipk
+Size: 5594762
+SHA256sum: e6776fadddc639ab680915f287eacbda32008f23d0cd46b3540404d417a61891
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+Architecture: arm_cortex-a9_vfpv3-d16
+Installed-Size: 1629771
+Filename: far2l-tiny_2.9.1.20261129_arm_cortex-a9_vfpv3-d16.ipk
+Size: 1626637
+SHA256sum: 1b616a536c71c3a4796b66260e71d7dd4bb14d9ec538909425e5f9fca2a3fc1f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+Architecture: arm_cortex-a9_vfpv3-d16
+Installed-Size: 3291138
+Filename: far2l_2.9.1.20261129_arm_cortex-a9_vfpv3-d16.ipk
+Size: 3284986
+SHA256sum: 748af50034fe68f3b33b8d81d17e7d14e2c26ac7e1f9fdac52fc7bd7e0ee7a7b
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

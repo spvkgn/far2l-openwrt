@@ -1,0 +1,52 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l-full
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1755196060
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 5639148
+Filename: far2l-full_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 5609645
+SHA256sum: 4b84489794f78c6d8b212a88a965358ed224c406fa9a7b61e932c0bf853e6037
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l-tiny
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1755196060
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 1632749
+Filename: far2l-tiny_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 1629274
+SHA256sum: 5016f008037a5cb329345cef65398ded043279adbe51c8d4944014b1dde93ba5
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1755196060
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 3297680
+Filename: far2l_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 3291951
+SHA256sum: 51446a328d70de6637516d2217ba9db9ed605bd81a923cb781ca40b7ddfeebcc
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

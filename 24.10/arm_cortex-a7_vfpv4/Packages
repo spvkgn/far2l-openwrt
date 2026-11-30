@@ -1,0 +1,43 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2-16
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 25169920
+Filename: far2l-full_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 5664976
+SHA256sum: 4f55f7962eccc6a3e39e58c70c1ab36feb227ff759d6721c0fa9573065fdb665
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 3891200
+Filename: far2l-tiny_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 1640015
+SHA256sum: 17e78f7bbcb914478df78999d786b7f0025df7ce94fb8c3eb040cca5001a9d85
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_cortex-a7_vfpv4
+Installed-Size: 8929280
+Filename: far2l_2.9.1.20261129_arm_cortex-a7_vfpv4.ipk
+Size: 3316556
+SHA256sum: 49f53039d1361752719c282bcf28e4063338a7992ce8cfbc0c2a79032fb779e4
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

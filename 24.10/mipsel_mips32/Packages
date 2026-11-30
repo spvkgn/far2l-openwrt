@@ -1,0 +1,43 @@
+Package: far2l-full
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2-16
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: mipsel_mips32
+Installed-Size: 28446720
+Filename: far2l-full_2.9.1.20261129_mipsel_mips32.ipk
+Size: 6068718
+SHA256sum: 1ca0aacc397594983204bf12baf2ec1b4731c3399774d33f6206cfec299bbb7f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: mipsel_mips32
+Installed-Size: 4833280
+Filename: far2l-tiny_2.9.1.20261129_mipsel_mips32.ipk
+Size: 1806082
+SHA256sum: 1adc5e5e7e238d84717cc8f5c8261036a9b2f5adec013cad5cda805dca68c6ad
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261129
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: mipsel_mips32
+Installed-Size: 11345920
+Filename: far2l_2.9.1.20261129_mipsel_mips32.ipk
+Size: 3626676
+SHA256sum: 766bcf9b23f5b850e85ae657232b0e949017b68be3636f3a890cd698a832fc8f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+
