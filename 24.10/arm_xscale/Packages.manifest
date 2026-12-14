@@ -1,0 +1,55 @@
+Package: far2l-full
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2-16
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1796804645
+URL: https://github.com/elfmz/far2l
+Architecture: arm_xscale
+Installed-Size: 25415680
+Filename: far2l-full_2.9.1.20261214_arm_xscale.ipk
+Size: 5749828
+SHA256sum: c947cf7067f88955b15c2be1e3a8597964b6eeb47437b67b800f7fa329df22f7
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1796804645
+URL: https://github.com/elfmz/far2l
+Architecture: arm_xscale
+Installed-Size: 3973120
+Filename: far2l-tiny_2.9.1.20261214_arm_xscale.ipk
+Size: 1673783
+SHA256sum: c11e1519ce59074ca496fa93fd486b30a4ce30ec133cf43695f74eedb18c2bf6
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl
+Source: /__w/far2l-openwrt/far2l-openwrt/far2l
+SourceName: far2l
+License: GPL-2
+LicenseFiles: LICENSE.txt
+Section: utils
+SourceDateEpoch: 1796804645
+URL: https://github.com/elfmz/far2l
+Architecture: arm_xscale
+Installed-Size: 9123840
+Filename: far2l_2.9.1.20261214_arm_xscale.ipk
+Size: 3378762
+SHA256sum: f7c6b9f4a4e4eff991c0a3e1e4e5cc3800b61397668185761b9a530316727f0b
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

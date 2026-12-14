@@ -1,0 +1,43 @@
+Package: far2l-full
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2-16
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_arm1176jzf-s_vfp
+Installed-Size: 25241600
+Filename: far2l-full_2.9.1.20261214_arm_arm1176jzf-s_vfp.ipk
+Size: 5703982
+SHA256sum: 0f9d2bd42f92b9b0cdf2dc65547013c16b973f5d6415dd595edc430146f86017
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_arm1176jzf-s_vfp
+Installed-Size: 3932160
+Filename: far2l-tiny_2.9.1.20261214_arm_arm1176jzf-s_vfp.ipk
+Size: 1662538
+SHA256sum: 5fc2e221be83519738fe69aae03ebfafc12398f7161bff4ac92f4e3ec129600f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+URL: https://github.com/elfmz/far2l
+Architecture: arm_arm1176jzf-s_vfp
+Installed-Size: 8990720
+Filename: far2l_2.9.1.20261214_arm_arm1176jzf-s_vfp.ipk
+Size: 3352194
+SHA256sum: 11f5575b47838a234d7c74428f778da02925782e993c81a27ecf6ec0b0b2b180
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

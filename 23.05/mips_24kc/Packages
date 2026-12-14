@@ -1,0 +1,40 @@
+Package: far2l-full
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+License: GPL-2
+Section: utils
+Architecture: mips_24kc
+Installed-Size: 5680205
+Filename: far2l-full_2.9.1.20261214_mips_24kc.ipk
+Size: 5646140
+SHA256sum: 2bdb33cbc9128b511263e0f20f4c99452ab936f3b585df330f14f3353c0cc4e5
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+Architecture: mips_24kc
+Installed-Size: 1666353
+Filename: far2l-tiny_2.9.1.20261214_mips_24kc.ipk
+Size: 1661619
+SHA256sum: 2c8871e620528f036b465eb5bc76f6b04bf60f7def020e9a7cd3f43e25dbabc6
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+Architecture: mips_24kc
+Installed-Size: 3341177
+Filename: far2l_2.9.1.20261214_mips_24kc.ipk
+Size: 3330797
+SHA256sum: 6913bb03afab5075b662742e2d00f42819cf5478d2830ae67b48ab6c36231cb4
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+

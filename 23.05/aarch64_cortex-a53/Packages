@@ -1,0 +1,40 @@
+Package: far2l-full
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl, libneon, libssh, libxml2
+License: GPL-2
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 5936968
+Filename: far2l-full_2.9.1.20261214_aarch64_cortex-a53.ipk
+Size: 5901034
+SHA256sum: aea804f1fc6acca8fbfac0826f8d12630f009e38654a6ce99310f4854d06fa9e
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with Colorer and NetRocks plugins
+
+Package: far2l-tiny
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6
+License: GPL-2
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 1741450
+Filename: far2l-tiny_2.9.1.20261214_aarch64_cortex-a53.ipk
+Size: 1738749
+SHA256sum: 75a7af17f38c80ebe848b4bf2d119759a2f960af8d482d6355d8959b24b6263f
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+ .
+ Build with no plugins, only English language
+
+Package: far2l
+Version: 2.9.1.20261214
+Depends: libc, libstdcpp6, libarchive-noopenssl
+License: GPL-2
+Section: utils
+Architecture: aarch64_cortex-a53
+Installed-Size: 3512957
+Filename: far2l_2.9.1.20261214_aarch64_cortex-a53.ipk
+Size: 3506182
+SHA256sum: 4302308b4096ac14778cf05480ef1c3960040e487a387a3305507b61d09aeab7
+Description:  Linux port of FAR Manager v2 (http://farmanager.com)
+
